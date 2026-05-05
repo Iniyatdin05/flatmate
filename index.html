@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talabalar uchun Ijara Uylar - Qoraqalpog'iston</title>
+    <style>
+        /* Umumiy sahifa sozlamalari */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            background-color: #e5e7eb; /* Ko'zga charchoq bermaydigan och kulrang fon */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        /* Iframe ni mobil telefon shaklida ushlab turuvchi konteyner */
+        .device-mockup {
+            width: 100%;
+            max-width: 414px; /* Standart mobil ekran kengligi (iPhone kabi) */
+            height: 100vh;
+            max-height: 896px; /* Standart mobil ekran balandligi */
+            background-color: #ffffff;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15); /* Chiroyli soya */
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* Figma iframe sozlamalari */
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Kichik ekranlarda (haqiqiy telefonda) to'liq ekran bo'lishi uchun */
+        @media (max-width: 480px) {
+            .device-mockup {
+                max-width: 100%;
+                max-height: 100vh;
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="device-mockup">
+        <!-- Sizning Figma loyihangiz shu yerda ishlaydi -->
+        <iframe 
+            src="https://patio-pastel-08891487.figma.site" 
+            allowfullscreen>
+        </iframe>
+    </div>
+
+</body>
+</html>
